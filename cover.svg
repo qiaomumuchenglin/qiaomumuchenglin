@@ -1,0 +1,123 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1200" height="300" viewBox="0 0 1200 300" role="img" aria-labelledby="title desc">
+  <title id="title">QIAOMUMUCHENGLIN · 3D ART / GAME DEV</title>
+  <desc id="desc">A floating amber cube and a sunset over a low-poly mountain lake framed by pine trees.</desc>
+  <defs>
+    <linearGradient id="sky" x2="0" y2="1">
+      <stop stop-color="#111431"/>
+      <stop offset=".4" stop-color="#423869"/>
+      <stop offset=".75" stop-color="#b96677"/>
+      <stop offset="1" stop-color="#f28970"/>
+    </linearGradient>
+    <radialGradient id="twilight" gradientUnits="userSpaceOnUse" cx="907" cy="187" r="320" gradientTransform="translate(0 55) scale(1 .7)">
+      <stop stop-color="#ffcb78"/>
+      <stop offset=".37" stop-color="#ff9362"/>
+      <stop offset=".65" stop-color="#dd6d68" stop-opacity=".63"/>
+      <stop offset="1" stop-color="#ad5277" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="shade">
+      <stop stop-color="#0e122c"/>
+      <stop offset=".34" stop-color="#151938" stop-opacity=".98"/>
+      <stop offset=".62" stop-color="#201d46" stop-opacity=".2"/>
+      <stop offset=".77" stop-color="#201d46" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="sun" x2="0" y2="1">
+      <stop stop-color="#fff9c4"/>
+      <stop offset="1" stop-color="#ffae67"/>
+    </linearGradient>
+    <linearGradient id="lake" x2="0" y2="1">
+      <stop stop-color="#f5a27d"/>
+      <stop offset=".4" stop-color="#b07493"/>
+      <stop offset="1" stop-color="#46457b"/>
+    </linearGradient>
+    <g id="pine">
+      <path fill="#101731" d="M-2 0v-20l-24 5 14-20-10 3 14-22-9 3 12-23-6 3L0-100 11-71l-6-3 12 23-9-3 14 22-10-3 14 20-24-5V0Z"/>
+      <path fill="#292952" d="M0-100v19l-5 9 5-2v12l-11 9 11-3v13l-16 9 16-4v12l-26 11 14-20-10 3 14-22-9 3 12-23-6 3Z"/>
+    </g>
+    <path id="star" d="M0-6 1-1 6 0 1 1 0 6-1 1-6 0-1-1Z" fill="#ffe2b3"/>
+  </defs>
+
+  <path fill="url(#sky)" d="M0 0h1200v300H0z"/>
+  <path fill="url(#twilight)" d="M0 0h1200v300H0z"/>
+  <path fill="url(#shade)" d="M0 0h1200v300H0z"/>
+  <g fill="#dedcf9">
+    <circle cx="39" cy="50" r="1"/><circle cx="128" cy="32" r="1.1"/>
+    <circle cx="241" cy="67" r="1.3"/><circle cx="331" cy="23" r=".9"/>
+    <circle cx="391" cy="89" r="1"/><circle cx="455" cy="64" r="1.5"/>
+    <circle cx="515" cy="39" r="1"/><circle cx="579" cy="103" r="1"/>
+    <circle cx="619" cy="42" r=".9"/><circle cx="662" cy="72" r="1.6"/>
+    <circle cx="691" cy="27" r="1"/><circle cx="744" cy="55" r="1"/>
+    <circle cx="802" cy="35" r="1.3"/><circle cx="779" cy="98" r=".9"/>
+    <circle cx="881" cy="13" r="1"/><circle cx="956" cy="54" r="1.2"/>
+    <circle cx="1022" cy="19" r="1"/><circle cx="991" cy="80" r="1"/>
+    <circle cx="1107" cy="43" r="1"/><circle cx="1184" cy="29" r="1.2"/>
+    <circle cx="49" cy="230" r="1"/><circle cx="334" cy="249" r=".9"/>
+    <circle cx="455" cy="218" r="1.2"/><circle cx="568" cy="188" r="1"/>
+  </g>
+  <use xlink:href="#star" transform="translate(290 52) scale(.65)"/>
+  <use xlink:href="#star" transform="translate(559 62) scale(.7)"/>
+  <use xlink:href="#star" transform="translate(725 75)"/>
+  <use xlink:href="#star" transform="translate(1052 51) scale(.75)"/>
+  <use xlink:href="#star" transform="translate(487 242) scale(.62)"/>
+  <path fill="#ffe7cc" opacity=".65" d="M686 97l-1-2 70-35Z"/>
+  <circle cx="904" cy="137" r="88" fill="#ffb473" opacity=".09"/>
+  <circle cx="904" cy="137" r="71" fill="#ffd183" opacity=".16"/>
+  <circle cx="904" cy="137" r="60" fill="url(#sun)"/>
+  <g fill="#ffb784">
+    <path d="M747 116h124l-31-4h-23l-17-4h-24Z" opacity=".63"/>
+    <path d="M783 122h96l-12 2h-76Z" opacity=".7"/>
+    <path d="M919 145h134l-13-7h-39l-22-5h-15l-14 8Z"/>
+    <path d="M932 151h72l-14 2h-47Z"/>
+  </g>
+
+  <!-- Faceted peaks and distant shore -->
+  <path fill="#ac5975" d="M686 210l91-56 17 6 27-18 49 41 32 12 31-17 24-19 18 5 18-19 57 40 59 43H686Z"/>
+  <path fill="#e08279" d="m821 142 49 41 32 12-60-18 5-5Z"/>
+  <path fill="#d47579" d="m957 159-24 19-31 17 46-10Z"/>
+  <path fill="#794574" d="m590 208 67-52 21 5 43-41 32 26 22 6 41 39 45 15 34 21H590Z"/>
+  <path fill="#cd747d" d="m721 120 32 26 22 6 41 39-50-22-5 6Z"/>
+  <path fill="#8e527f" d="m721 120-43 41-6 27 36-29Z"/>
+  <path fill="#724371" d="m900 225 43-28 29-10 39-45 19-7 40-43 29 24 14-3 87 70v44Z"/>
+  <path fill="#e38b7c" d="m1070 92-40 43-19 7-39 45 57-29 6-14 19-9Z"/>
+  <path fill="#995477" d="m1070 92-16 43-25 23 35-10 14-17Z"/>
+  <path fill="#5c3969" d="m1070 92 29 24 14-3 87 70-80-37-13 5Z"/>
+  <path fill="#513869" d="M443 236l98-27 61 4 60-32 30 4 44-24 46 35 48 6 34 16 43 10v12Z"/>
+  <path fill="#383361" d="m736 161-44 24-30-4-60 32 80-7 16 7Z"/>
+  <path fill="#523361" d="m918 228 51-18 27-4 44-26 32 4 78-49 50 8v92Z"/>
+
+  <!-- The lake and its broken reflection -->
+  <path fill="url(#lake)" d="M667 227h466v73H667Z"/>
+  <path fill="#ffcf95" d="M837 227h131l-88 3h-22Zm35 6h67l-22 3h-57Zm12 8h74l-11 2h-76Zm-21 7h61l-7 3h-71Zm25 9h54l-17 3h-53Z"/>
+  <path fill="#ffbc96" d="M879 267h26l22 3h-65Zm25 11h45l-13 2h-26Zm-54 7h63l-11 3h-38Z" opacity=".77"/>
+  <path fill="#705581" d="m750 236 110 2-45 2h-65Zm198 8h100l-65 2Zm-120 14h42l-53 3Zm111 6 95-3v4Zm-109 12h37l-21 2Z"/>
+
+  <!-- Foreground ridges and pines -->
+  <path fill="#2b2b54" d="m0 250 79 18 58-4 76 14 153-14 72 8 84-24 48-1 86-40 48 11 27-8 62 17 53 18H725l69 26 58 29H0Z"/>
+  <path fill="#25264b" d="m1200 184-57-7-34 24-39-6-50 33-43 7 100 8-112 24 14 33h221Z"/>
+  <g opacity=".95">
+    <use xlink:href="#pine" transform="translate(740 238) scale(.46)"/>
+    <use xlink:href="#pine" transform="translate(765 243) scale(.28)"/>
+    <use xlink:href="#pine" transform="translate(1026 238) scale(.37)"/>
+    <use xlink:href="#pine" transform="translate(1043 231) scale(.53)"/>
+    <use xlink:href="#pine" transform="translate(1063 240) scale(.4)"/>
+  </g>
+  <path fill="#101630" d="m0 278 98 14 100-6 129 8 97-8 42 2 85-23 44 3 68-25 93 17 92 40H0Zm1200-61-115 16-28 19-43 5-58 27-28 16h272Z"/>
+  <use xlink:href="#pine" transform="translate(636 269) scale(.65)"/>
+  <use xlink:href="#pine" transform="translate(670 259) scale(.94)"/>
+  <use xlink:href="#pine" transform="translate(704 264) scale(.67)"/>
+  <use xlink:href="#pine" transform="translate(790 289) scale(.42)"/>
+  <use xlink:href="#pine" transform="translate(1007 283) scale(.63)"/>
+  <use xlink:href="#pine" transform="translate(1075 268) scale(1.32)"/>
+  <use xlink:href="#pine" transform="translate(1132 246) scale(1.98)"/>
+  <use xlink:href="#pine" transform="translate(1183 254) scale(1.43)"/>
+
+  <!-- Isometric mark and wordmark -->
+  <g transform="translate(68 66)">
+    <path fill="#ffe0a5" d="m0 9 16-9 16 9-16 9Z"/>
+    <path fill="#ffae73" d="M0 11l15 9v17L0 28Z"/>
+    <path fill="#e67566" d="M32 11l-15 9v17l15-9Z"/>
+  </g>
+  <g font-family="Arial, Liberation Sans, sans-serif">
+    <text x="64" y="164" font-size="49" letter-spacing="1.1" font-weight="700" fill="#fff8ec">QIAOMUMUCHENGLIN</text>
+    <text x="69" y="207" font-size="18" letter-spacing="4.6" font-weight="700" fill="#ffc28f">3D ART / GAME DEV</text>
+  </g>
+</svg>
